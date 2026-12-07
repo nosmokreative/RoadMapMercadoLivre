@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📖 Documentação
+    url: https://github.com/nosmokreative/RoadMapMercadoLivre/tree/main/docs
+    about: Guias de conteúdo, arquitetura e versionamento.
+  - name: 📜 Termos oficiais do programa de afiliados
+    url: https://www.mercadolivre.com.br/ajuda/30228
+    about: Fonte que prevalece sobre o conteúdo do app.

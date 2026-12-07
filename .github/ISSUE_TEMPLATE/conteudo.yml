@@ -1,0 +1,32 @@
+name: 📚 Conteúdo
+description: Regra desatualizada, erro em lição, pergunta ou glossário
+title: "fix(trilha): "
+labels: [conteudo]
+body:
+  - type: input
+    id: onde
+    attributes:
+      label: Onde está
+      placeholder: "Capítulo 2, lição c2a / pergunta 37 / termo EPC"
+    validations:
+      required: true
+  - type: textarea
+    id: atual
+    attributes:
+      label: Texto atual
+    validations:
+      required: true
+  - type: textarea
+    id: correto
+    attributes:
+      label: Como deveria ser
+    validations:
+      required: true
+  - type: input
+    id: fonte
+    attributes:
+      label: Fonte oficial
+      description: Link do Mercado Livre ou outra fonte confiável.
+      placeholder: "https://www.mercadolivre.com.br/ajuda/..."
+    validations:
+      required: true
