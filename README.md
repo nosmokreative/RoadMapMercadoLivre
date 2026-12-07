@@ -7,6 +7,7 @@
 [![Versão](https://img.shields.io/badge/versão-13.0.0-3483fa)](CHANGELOG.md)
 [![Stack](https://img.shields.io/badge/stack-HTML%20%2B%20JS%20puro-f7df1e)](#stack)
 [![Dependências](https://img.shields.io/badge/dependências-0-00a650)](#stack)
+[![Licença](https://img.shields.io/badge/licença-todos%20os%20direitos%20reservados-555)](LICENSE)
 [![Conteúdo](https://img.shields.io/badge/conteúdo%20conferido-out%2F2026-ff7733)](#avisos)
 
 [Começando](#começando) · [Funcionalidades](#funcionalidades) · [Documentação](#documentação) · [Changelog](CHANGELOG.md)
@@ -25,6 +26,7 @@
 - [Documentação](#documentação)
 - [Versionamento](#versionamento)
 - [Avisos](#avisos)
+- [Licença](#licença)
 
 ## Sobre
 
@@ -126,7 +128,8 @@ python -m http.server 8000   # abrir http://localhost:8000
 ├── docs/             Documentação técnica
 ├── .github/          Modelos de issue, PR e notas de versão
 ├── CHANGELOG.md
-└── CONTRIBUTING.md
+├── CONTRIBUTING.md
+└── LICENSE
 ```
 
 > [!IMPORTANT]
@@ -160,6 +163,10 @@ Segue [Versionamento Semântico](https://semver.org/lang/pt-BR/) e o formato [Ke
 > Impostos e formalização: confirmar com um contador.
 
 Fontes oficiais: [Termos](https://www.mercadolivre.com.br/ajuda/30228) · [Comissões](https://www.mercadolivre.com.br/ajuda/27913) · [Como recomendar](https://www.mercadolivre.com.br/ajuda/30084)
+
+## Licença
+
+© 2026 nosmokreative. **Todos os direitos reservados.** Código e conteúdo de autoria própria; nenhum uso, cópia ou redistribuição sem autorização por escrito. Ver [LICENSE](LICENSE).
 
 ---
 

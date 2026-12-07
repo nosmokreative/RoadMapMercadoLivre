@@ -2,6 +2,9 @@
 
 Guia de fluxo de trabalho do projeto: branches, commits, pull requests e revisão.
 
+> [!NOTE]
+> Projeto de autoria própria, com todos os direitos reservados ([LICENSE](LICENSE)). Este guia registra o fluxo de trabalho do autor; contribuições externas só com autorização prévia.
+
 ## Índice
 
 - [Antes de começar](#antes-de-começar)

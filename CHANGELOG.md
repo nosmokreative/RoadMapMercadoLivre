@@ -12,6 +12,7 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e 
 
 - Documentação profissional: README, índice em `docs/`, guias de conteúdo, arquitetura e versionamento.
 - `CONTRIBUTING.md` com convenção de commits, branches e pull requests.
+- Arquivo `LICENSE`: todos os direitos reservados.
 - Modelos de issue (bug, melhoria, conteúdo), de pull request e configuração de notas de versão automáticas em `.github/`.
 
 ## [13.0.0] - 2026-11-03
