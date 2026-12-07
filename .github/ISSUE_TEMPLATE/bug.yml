@@ -1,0 +1,51 @@
+name: 🐛 Bug
+description: Algo não funciona como deveria
+title: "fix: "
+labels: [bug]
+body:
+  - type: textarea
+    id: oque
+    attributes:
+      label: O que aconteceu
+      description: Descreva o problema.
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Como reproduzir
+      placeholder: |
+        1. Abrir a guia ...
+        2. Clicar em ...
+        3. Ver o erro
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: O que era esperado
+    validations:
+      required: true
+  - type: dropdown
+    id: guia
+    attributes:
+      label: Guia
+      options: [Trilha, Treino, Habilidades, Missões, Simulador, Perfil, Kit, Estudo, Kanban, Quadro, Painel, Sincronização, Outra]
+    validations:
+      required: true
+  - type: dropdown
+    id: ambiente
+    attributes:
+      label: Onde
+      multiple: true
+      options: [Artefato no celular, Artefato no PC, Arquivo local, GitHub Pages]
+  - type: input
+    id: versao
+    attributes:
+      label: Versão
+      description: Aparece no rodapé da guia Kit.
+      placeholder: "13.0.0"
+  - type: textarea
+    id: extra
+    attributes:
+      label: Prints ou erros do console

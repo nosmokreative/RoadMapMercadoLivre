@@ -1,37 +1,77 @@
 # Changelog
 
-Histórico reconstruído a partir dos comentários do código e do rodapé do Kit. Versões anteriores à v13 não estão no Git.
+Todas as mudanças relevantes deste projeto ficam registradas aqui.
 
-## v13 — 03/11/2026
+O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o projeto adota o [Versionamento Semântico](https://semver.org/lang/pt-BR/) a partir da 13.0.0. Regras em [docs/VERSIONAMENTO.md](docs/VERSIONAMENTO.md).
 
-- **Sincronização por item:** celular e PC editam ao mesmo tempo sem perder nada (vence a mudança mais recente de cada tarefa, nota, objeto ou lançamento).
-- Exclusões guardadas como lápides por 45 dias.
-- App dividido em arquivos separados: `conteudo.js`, `ws.js`, `perguntas.js`, `painel.js`.
+> As versões anteriores à 13.0.0 foram reconstruídas a partir dos comentários do código e do rodapé do app. Datas não registradas aparecem como `—`.
 
-## v12
+## [Não lançado]
 
-- **Painel** (estilo ClickUp/Monday): cartões configuráveis em grade de 12 colunas, modo de edição, modelos, PNG e tela cheia.
-- **Resultados de mídia** em 3 blocos — Campanha · Público · Anúncios — com Investimento, ROAS, Ad Spent, GMV e linha geral.
+### Adicionado
 
-## v11
+- Documentação profissional: README, índice em `docs/`, guias de conteúdo, arquitetura e versionamento.
+- `CONTRIBUTING.md` com convenção de commits, branches e pull requests.
+- Modelos de issue (bug, melhoria, conteúdo), de pull request e configuração de notas de versão automáticas em `.github/`.
 
-- **86 perguntas estilo vestibular:** 5 alternativas (A–E), pegadinhas explicadas e gabarito balanceado.
+## [13.0.0] - 2026-11-03
 
-## v10
+### Adicionado
 
-- Base comum (`W`), IDs únicos, eventos internos e sincronização com o banco do artefato.
-- Guias novas: **Estudo** (notas), **Kanban** (estilo ClickUp) e **Quadro** (estilo FigJam/Miro).
-- Automações *Quando → Se → Então*.
-- Atalhos globais, ajuda (`?`) e acessibilidade.
+- Sincronização por item: celular e PC editam ao mesmo tempo sem perder alterações; vence a mudança mais recente de cada tarefa, nota, objeto ou lançamento.
+- Exclusões guardadas por 45 dias para não reaparecerem vindas de outro aparelho.
 
-## v9
+### Alterado
 
-- Menu com 7 abas, guia Missões, atalhos.
+- **Incompatível:** app dividido em arquivos separados (`conteudo.js`, `ws.js`, `perguntas.js`, `painel.js`). Publicações antigas de arquivo único precisam ser substituídas por inteiro.
 
-## v8
+## [12.0.0] - —
 
-- Layout responsivo e "mesa de estudo" (anotações durante as lições).
+### Adicionado
 
-## v4
+- Guia **Painel**: cartões configuráveis em grade de 12 colunas, modo de edição, modelos, exportação PNG e tela cheia.
+- **Resultados de mídia** em 3 blocos (Campanha, Público, Anúncios) com Investimento, ROAS, Ad Spent, GMV e linha geral.
 
-- Conteúdo da trilha reescrito a partir do roteiro de estudos + Base de Conhecimento (regras oficiais, out/2026).
+## [11.0.0] - —
+
+### Alterado
+
+- Cartões de pergunta substituídos por 86 questões estilo vestibular: 5 alternativas, pegadinhas explicadas e gabarito balanceado.
+
+## [10.0.0] - —
+
+### Adicionado
+
+- Base comum de dados, eventos internos e sincronização com o banco do artefato.
+- Guias **Estudo**, **Kanban** e **Quadro**.
+- Automações *Quando → Se → Então* no Kanban.
+- Atalhos globais, ajuda de teclado e melhorias de acessibilidade.
+
+## [9.0.0] - —
+
+### Adicionado
+
+- Guia **Missões** e atalhos.
+
+### Alterado
+
+- Menu reorganizado em 7 abas.
+
+## [8.0.0] - —
+
+### Adicionado
+
+- Mesa de estudo: anotações durante as lições.
+
+### Alterado
+
+- Layout responsivo para celular e desktop.
+
+## [4.0.0] - —
+
+### Alterado
+
+- Conteúdo da trilha reescrito a partir do roteiro de estudos e das regras oficiais do programa (out/2026).
+
+[Não lançado]: https://github.com/nosmokreative/RoadMapMercadoLivre/compare/v13.0.0...HEAD
+[13.0.0]: https://github.com/nosmokreative/RoadMapMercadoLivre/releases/tag/v13.0.0

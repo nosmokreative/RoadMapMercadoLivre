@@ -2,7 +2,8 @@
 
 Todo o conteúdo didático fica em `conteudo.js` (antes da linha `const UC=`) e em `perguntas.js`. Não há build: editou, salvou, recarregou.
 
-Regra de ouro: **onde o material de estudo diverge dos termos oficiais do Mercado Livre, vale o oficial.** Ao mudar regra, comissão ou prazo, atualizar também a data de conferência no README.
+> [!IMPORTANT]
+> Regra de ouro: **onde o material de estudo diverge dos termos oficiais do Mercado Livre, vale o oficial.** Ao mudar regra, comissão ou prazo, atualizar também a data de conferência no README.
 
 ---
 
@@ -135,4 +136,4 @@ Trilhas paralelas que aprofundam um tema.
 - [ ] Nenhum `input.k` repetido
 - [ ] Cartões `q` e `perguntas.js` continuam alinhados (`WS.quizV11.mismatch` vazio)
 - [ ] Termos `[[...]]` existem no `GLOSS`
-- [ ] Versão e data atualizadas no rodapé do Kit (`index.html`), no cabeçalho dos `.js` e no [CHANGELOG](../CHANGELOG.md)
+- [ ] Linha em **[Não lançado]** no [CHANGELOG](../CHANGELOG.md) — conteúdo novo é MINOR, correção é PATCH ([regras](VERSIONAMENTO.md))

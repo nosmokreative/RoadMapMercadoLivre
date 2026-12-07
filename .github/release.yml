@@ -1,0 +1,23 @@
+changelog:
+  exclude:
+    labels:
+      - skip-changelog
+  categories:
+    - title: ⚠️ Mudanças incompatíveis
+      labels:
+        - breaking-change
+    - title: ✨ Novidades
+      labels:
+        - feature
+    - title: 📚 Conteúdo da trilha
+      labels:
+        - conteudo
+    - title: 🐛 Correções
+      labels:
+        - bug
+    - title: 📝 Documentação
+      labels:
+        - documentation
+    - title: 🔧 Outras mudanças
+      labels:
+        - "*"

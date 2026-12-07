@@ -1,0 +1,28 @@
+name: ✨ Melhoria
+description: Ideia de funcionalidade ou ajuste
+title: "feat: "
+labels: [feature]
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: Problema ou objetivo
+      description: O que falta hoje e por que importa.
+    validations:
+      required: true
+  - type: textarea
+    id: proposta
+    attributes:
+      label: Proposta
+    validations:
+      required: true
+  - type: textarea
+    id: alternativas
+    attributes:
+      label: Alternativas consideradas
+  - type: checkboxes
+    id: impacto
+    attributes:
+      label: Impacto
+      options:
+        - label: Pode mudar IDs, chaves ou formato de dados salvos (MAJOR)
